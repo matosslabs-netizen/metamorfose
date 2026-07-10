@@ -34,7 +34,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "Cuidado especializado para sua recuperação pós-cirúrgica.",
+          "Cuidado especializado para sua recuperação pós-cirúrgica em Brasília.",
       },
     ],
   }),
