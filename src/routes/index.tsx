@@ -24,7 +24,7 @@ declare const fbq:
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Metamorfose Pós-Operatório | Recuperação Especializada" },
+      { title: "Metamorfose Pós-Operatório | Recuperação Especializada em Brasília" },
       {
         name: "description",
         content:
