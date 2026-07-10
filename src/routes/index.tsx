@@ -37,7 +37,7 @@ export const Route = createFileRoute("/")({
   component: LandingPage,
 });
 
-const WHATSAPP_URL = "https://wa.me/5561999999999";
+const WHATSAPP_URL = "https://wa.me/5561991993613?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Metamorfose%20P%C3%B3s-Operat%C3%B3rio.%20Tenho%20interesse%20em%20conhecer%20melhor%20o%20protocolo%20de%20p%C3%B3s-operat%C3%B3rio%20e%20gostaria%20de%20tirar%20algumas%20d%C3%BAvidas.%20Pode%20me%20ajudar%3F";
 
 function useReveal() {
   useEffect(() => {
@@ -68,11 +68,27 @@ function CtaButton({
   className?: string;
 }) {
   const base =
-    "inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold tracking-wide uppercase transition-all duration-300 hover:-translate-y-0.5";
+    "inline-flex items-center justify-center rounded-full px-8 py-3.5 text-[13px] font-semibold uppercase tracking-[0.08em] transition-all duration-500 ease-out hover:-translate-y-1 hover:scale-[1.02] active:scale-95";
+
   const styles =
     variant === "primary"
-      ? "bg-gradient-gold text-white shadow-gold hover:shadow-[0_22px_50px_-18px_rgba(160,107,16,0.6)]"
-      : "border border-[color:var(--gold)] text-[color:var(--gold-dark)] hover:bg-[color:var(--cream)]";
+      ? `
+        bg-gradient-gold
+        text-white
+        border
+        border-[#d8b25c]
+        shadow-[0_10px_25px_rgba(160,107,16,0.25)]
+        hover:shadow-[0_18px_45px_rgba(160,107,16,0.45)]
+        hover:brightness-105
+      `
+      : `
+        bg-white
+        border
+        border-[color:var(--gold)]
+        text-[color:var(--gold-dark)]
+        hover:bg-[color:var(--cream)]
+      `;
+
   return (
     <a
       href={WHATSAPP_URL}
@@ -97,7 +113,7 @@ function Header() {
 
   const links = [
     { href: "#sobre", label: "Sobre" },
-    { href: "#porque", label: "Por que o Pós-Op?" },
+    { href: "#porque", label: "Benefícios" },
     { href: "#avaliacoes", label: "Avaliações" },
     { href: "#faq", label: "FAQ" },
   ];
@@ -106,18 +122,18 @@ function Header() {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         scrolled
-          ? "bg-white/95 backdrop-blur-md border-b border-[color:var(--gold)]/25 shadow-soft"
-          : "bg-transparent"
+          ? "bg-[#FCFAF6]/95 backdrop-blur-xl border-b border-[#E7D8B6] shadow-md"
+          : "bg-[#FCFAF6]/90 backdrop-blur-md"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5 md:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2.5 md:px-8">
         <a href="#top" className="flex items-center gap-2.5">
-          <img src={logoM} alt="Metamorfose" className="h-10 w-10" width={40} height={40} />
+          <img src={logoM} alt="Metamorfose" className="h-13 w-13" width={54} height={54} />
           <div className="leading-tight">
-            <div className="font-serif text-lg font-semibold text-[color:var(--gold-dark)]">
+            <div className="font-serif text-2xl font-semibold tracking-wide">
               Metamorfose
             </div>
-            <div className="text-[10px] uppercase tracking-[0.22em] text-[color:var(--ink-soft)]">
+            <div className="text-xs tracking-[0.35em] uppercase tracking-[0.22em] text-[color:var(--ink-soft)]">
               Pós-Operatório
             </div>
           </div>
@@ -128,7 +144,7 @@ function Header() {
             <a
               key={l.href}
               href={l.href}
-              className="text-sm font-medium text-[color:var(--ink)] transition-colors hover:text-[color:var(--gold-dark)]"
+              className="relative text-sm font-medium text-[color:var(--ink)] transition-all duration-300 hover:text-[color:var(--gold-dark)] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[color:var(--gold)] after:transition-all after:duration-300 hover:after:w-full"
             >
               {l.label}
             </a>
@@ -180,8 +196,26 @@ function Hero() {
       />
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 md:px-8 lg:grid-cols-[1.05fr_1fr] lg:items-center">
         <div className="reveal">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[color:var(--gold)]/30 bg-white/60 px-4 py-1.5 text-xs uppercase tracking-[0.22em] text-[color:var(--gold-dark)]">
-            <Sparkles size={14} /> Cuidado pós-cirúrgico de elite
+          <div className="
+premium-badge
+mb-6
+inline-flex
+items-center
+gap-2
+rounded-full
+border
+border-[#D8B15C]
+bg-[#FFF9EF]
+px-5
+py-2
+text-[11px]
+font-medium
+uppercase
+tracking-[0.28em]
+text-[color:var(--gold-dark)]
+shadow-sm
+">
+            <Sparkles size={14} /> Referência em Pós-Operatório em Brasília
           </div>
           <h1 className="font-serif text-5xl leading-[1.05] text-gradient-gold md:text-6xl lg:text-7xl">
             Metamorfose
@@ -263,8 +297,8 @@ function About() {
             Na Metamorfose, acreditamos que a cirurgia é apenas o começo da sua
             transformação. O verdadeiro resultado que você tanto deseja começa
             na recuperação. Somos especializados em pós-operatório, com uma
-            equipe treinada para cuidar de cada detalhe da sua recuperação — do
-            controle do edema à cicatrização perfeita, do conforto emocional ao
+            equipe treinada para cuidar de cada detalhe da sua recuperação; do
+            controle do edema à cicatrização perfeita; do conforto emocional ao
             resultado estético que você merece.
           </p>
           <p className="mt-4 font-serif text-xl italic text-[color:var(--gold-dark)]">
@@ -352,22 +386,22 @@ function WhySection() {
 function Testimonials() {
   const items = [
     {
-      name: "Mariana R.",
+      name: "Mariana",
       text:
         "Nunca imaginei que o pós-operatório faria tanta diferença. A Nalva e toda a equipe Metamorfose me acompanharam em cada etapa, e o resultado superou todas as minhas expectativas. Me senti segura e cuidada do início ao fim.",
     },
     {
-      name: "Camila S.",
+      name: "Camila",
       text:
         "A Equipe Metamorfose é incrível! Fiz minha abdominoplastia e tive medo de como seria a recuperação. Com elas, foi tranquilo, rápido e o resultado ficou perfeito. Indico de olhos fechados.",
     },
     {
-      name: "Fernanda M.",
+      name: "Fernanda",
       text:
-        "A Nalva tem um cuidado especial com cada paciente. Sentia que estava sendo atendida por alguém que realmente se importava com meu bem-estar. A clínica é linda, limpa e super profissional.",
+        "Escolhi a Metamorfose por indicação e foi a melhor decisão. Fui acompanhada pela Marta. Uma profissional super atenciosa e carismática. Minha recuperação foi muito mais tranquila do que eu imaginava.",
     },
     {
-      name: "Juliana T.",
+      name: "Juliana",
       text:
         "Passei por uma lipo e a Equipe Metamorfose foi fundamental para o meu resultado. Elas sabem exatamente o que fazer em cada fase, são atenciosas e super qualificadas. Meu resultado ficou muito além do que esperava!",
     },
@@ -419,7 +453,7 @@ function FAQ() {
   const faqs = [
     {
       q: "O pós-operatório é obrigatório após uma cirurgia plástica?",
-      a: "Não é obrigatório por lei, mas é altamente recomendado por todos os cirurgiões plásticos. O acompanhamento especializado reduz riscos, acelera a recuperação e potencializa o resultado final da cirurgia.",
+      a: "Não é obrigatório, mas é altamente recomendado por todos os cirurgiões plásticos. O acompanhamento especializado reduz riscos, acelera a recuperação e potencializa o resultado final da cirurgia.",
     },
     {
       q: "Quando devo começar o pós-operatório?",
@@ -435,7 +469,7 @@ function FAQ() {
     },
     {
       q: "Como posso agendar minha avaliação?",
-      a: "É simples! Clique em qualquer botão \"Agendar meu Pós-Operatório\" e você será direcionada diretamente para o nosso WhatsApp. Nosso atendimento é rápido e carinhoso.",
+      a: "É simples! Clique em  \"Agendar meu Pós-Operatório\" e você será direcionada diretamente para o nosso WhatsApp. Nossa equipe está pronta para te atender!",
     },
   ];
   const [open, setOpen] = useState<number | null>(0);
@@ -539,12 +573,12 @@ function Footer() {
         <a href="#top" className="flex items-center gap-2">
           <img src={logoM} alt="Metamorfose" className="h-9 w-9" width={36} height={36} />
           <span className="font-serif text-lg font-semibold text-[color:var(--gold-dark)]">
-            Metamorfose
+            Metamorfose Pós-Operatório
           </span>
         </a>
         <div className="flex gap-4">
           <a
-            href="https://instagram.com"
+            href="http://instagram.com/metamorfoseposoperatorio"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"

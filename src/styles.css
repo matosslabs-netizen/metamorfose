@@ -45,9 +45,9 @@
   --radius: 0.5rem;
 
   /* Brand */
-  --gold: #c9922a;
-  --gold-light: #e8b84b;
-  --gold-dark: #a06b10;
+  --gold: #B8860B;
+  --gold-light: #D4AF37;
+  --gold-dark: #8C6A16;
   --cream: #fdf8f0;
   --ink: #2c1a00;
   --ink-soft: #6b4f2a;
@@ -136,4 +136,45 @@
 
 .reveal.in-view {
   animation: reveal-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes shine {
+  from {
+    left: -60px;
+  }
+
+  to {
+    left: calc(100% + 60px);
+  }
+}
+
+.premium-badge {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.premium-badge::after {
+  content: "";
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  width: 40px;
+
+  left: -60px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,.8),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+
+  animation: shine 4s linear infinite;
+
+  pointer-events: none;
 }
