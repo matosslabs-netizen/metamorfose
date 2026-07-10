@@ -17,6 +17,10 @@ import heroImg from "@/assets/hero-clinic.jpg";
 import aboutImg from "@/assets/about-clinic.jpg";
 import logoM from "@/assets/logo-m.png";
 
+declare const fbq:
+  | ((...args: any[]) => void)
+  | undefined;
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -92,9 +96,14 @@ function CtaButton({
   return (
     <a
       href={WHATSAPP_URL}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={`${base} ${styles} ${className}`}
+    target="_blank"
+    rel="noopener noreferrer"
+    onClick={() => {
+      if (typeof fbq !== "undefined") {
+        fbq("track", "Contact");
+    }
+  }}
+  className={`${base} ${styles} ${className}`}
     >
       {children}
     </a>
@@ -610,6 +619,11 @@ function WhatsAppFloat() {
       href={WHATSAPP_URL}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={() => {
+    if (typeof fbq !== "undefined") {
+      fbq("track", "Contact");
+    }
+  }}
       aria-label="Falar no WhatsApp"
       className="fixed bottom-6 right-6 z-50 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-[0_12px_30px_-8px_rgba(37,211,102,0.6)] transition-transform hover:scale-110"
     >
