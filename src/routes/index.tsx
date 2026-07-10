@@ -161,8 +161,8 @@ function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <CtaButton className="hidden md:inline-flex !px-5 !py-2.5 !text-xs">
-            Agendar meu Pós-Operatório
+          <CtaButton className="!px-3 !py-2 !text-[10px]">
+            Agendar
           </CtaButton>
           <button
             aria-label="Abrir menu"
