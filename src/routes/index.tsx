@@ -281,11 +281,20 @@ shadow-sm
               }}
             />
           </div>
-          <div className="absolute bottom-4 left-4 w-[160px] rounded-2xl border border-[color:var(--gold)]/20 bg-white/95 backdrop-blur-md p-4 shadow-soft md:w-auto md:-bottom-6 md:-left-6">
-            <div className="font-serif text-3xl text-gradient-gold">Atendimento Humanizado</div>
-            <div className="text-xs uppercase tracking-wider text-[color:var(--ink-soft)]">
-              6 anos cuidando de recuperações
+          <div className="absolute bottom-4 left-4 w-[190px] rounded-2xl border border-[color:var(--gold)]/20 bg-white/95 p-4 shadow-soft backdrop-blur-md sm:w-[210px] md:-bottom-6 md:-left-6 md:w-auto md:p-6">
+
+            <div className="font-serif text-2xl leading-tight text-gradient-gold md:text-3xl">
+              Atendimento
+              <br className="md:hidden" />
+              <span className="md:ml-2">Humanizado</span>
             </div>
+
+            <div className="mt-2 text-[11px] leading-relaxed uppercase tracking-[0.12em] text-[color:var(--ink-soft)] md:text-xs">
+              HÁ 6 ANOS CUIDANDO
+              <br />
+              DE RECUPERAÇÕES
+            </div>
+
           </div>
         </div>
       </div>
