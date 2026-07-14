@@ -197,7 +197,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden pt-32 pb-20 md:pt-30 md:pb-20">
+    <section id="top" className="relative overflow-hidden pt-32 pb-20 md:pt-20 md:pb-28">
       <div className="absolute inset-0 -z-10 bg-gradient-gold-soft" />
       <div
         className="absolute -top-32 -right-40 -z-10 h-[520px] w-[520px] rounded-full opacity-30 blur-3xl"
@@ -327,7 +327,7 @@ function TreatmentFlow() {
 
 <section
 id="tratamento"
-className="bg-[color:var(--cream)] md:pt-20 md:pb-17"
+className="bg-[color:var(--cream)] py-24 md:py-32"
 >
 
 <div className="mx-auto max-w-7xl px-6">
@@ -450,7 +450,7 @@ font-semibold
 
 function About() {
   return (
-    <section id="sobre" className="bg-white py-20 md:py-20">
+    <section id="sobre" className="bg-white py-24 md:py-32">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-14 px-5 md:px-8 lg:grid-cols-2 lg:items-center">
         <div className="reveal order-2 lg:order-1">
           <div className="relative overflow-hidden rounded-[2rem] shadow-soft">
@@ -525,7 +525,7 @@ function WhySection() {
     },
   ];
   return (
-    <section id="porque" className="bg-[color:var(--cream)] py-20 md:py-20">
+    <section id="porque" className="bg-[color:var(--cream)] py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
           <div className="mb-3 text-xs uppercase tracking-[0.3em] text-[color:var(--gold-dark)]">
@@ -590,7 +590,7 @@ function Testimonials() {
     },
   ];
   return (
-    <section id="avaliacoes" className="bg-white py-20 md:py-20">
+    <section id="avaliacoes" className="bg-white py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
           <div className="mb-3 text-xs uppercase tracking-[0.3em] text-[color:var(--gold-dark)]">
@@ -657,7 +657,7 @@ function FAQ() {
   ];
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <section id="faq" className="bg-[color:var(--cream)] py-20 md:py-20">
+    <section id="faq" className="bg-[color:var(--cream)] py-24 md:py-32">
       <div className="mx-auto max-w-4xl px-5 md:px-8">
         <div className="reveal text-center">
           <div className="mb-3 text-xs uppercase tracking-[0.3em] text-[color:var(--gold-dark)]">
@@ -708,7 +708,7 @@ function FAQ() {
 
 function FinalCta() {
   return (
-    <section className="relative overflow-hidden py-18 md:py-18">
+    <section className="relative overflow-hidden py-24 md:py-32">
       <div
         className="absolute inset-0 -z-10"
         style={{
