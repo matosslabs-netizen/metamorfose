@@ -121,7 +121,7 @@ function Header() {
   }, []);
 
   const links = [
-    { href: "#sobre", label: "Sobre" },
+    { href: "#tratamento", label: "Como Funciona?" },
     { href: "#porque", label: "Benefícios" },
     { href: "#avaliacoes", label: "Avaliações" },
     { href: "#faq", label: "FAQ" },
@@ -142,7 +142,7 @@ function Header() {
             <div className="font-serif text-2xl font-semibold tracking-wide">
               Metamorfose
             </div>
-            <div className="text-xs tracking-[0.35em] uppercase tracking-[0.22em] text-[color:var(--ink-soft)]">
+            <div className="text-xs tracking-[0.20em] uppercase tracking-[0.20em] text-[color:var(--ink-soft)]">
               Pós-Operatório
             </div>
           </div>
@@ -197,7 +197,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
+    <section id="top" className="relative overflow-hidden pt-32 pb-20 md:pt-30 md:pb-20">
       <div className="absolute inset-0 -z-10 bg-gradient-gold-soft" />
       <div
         className="absolute -top-32 -right-40 -z-10 h-[520px] w-[520px] rounded-full opacity-30 blur-3xl"
@@ -220,11 +220,11 @@ py-2
 text-[10px]
 font-medium
 uppercase
-tracking-[0.28em]
+tracking-[0.25em]
 text-[color:var(--gold-dark)]
 shadow-sm
 ">
-            <Sparkles size={13} /> Especialistas na recuperação de pacientes pós-cirúrgicas em Brasília
+            <Sparkles size={13} /> Clínica especializada em pós-operatório em Brasília
           </div>
           <h1 className="font-serif leading-none text-gradient-gold">
 
@@ -239,7 +239,7 @@ shadow-sm
           </h1>
 
           <h2 className="mt-1 max-w-[520px] font-serif text-[2.3rem] leading-tight text-gradient-gold md:text-4xl">
-            Proteja esse resultado.
+            Proteja seu resultado.
           </h2>
 {/*           <h1 className="max-w-[620px] font-serif text-[3.2rem] leading-[1.08] text-gradient-gold md:text-5xl lg:text-6xl">
 {            Sua cirurgia foi um investimento.
@@ -256,7 +256,7 @@ shadow-sm
           <div className="mt-9 flex flex-wrap gap-4">
             <CtaButton>Quero falar com um especialista</CtaButton>
             <a
-              href="#sobre"
+              href="#tratamento"
               className="inline-flex items-center justify-center rounded-full px-7 py-3.5 text-sm font-semibold uppercase tracking-wide text-[color:var(--ink)] transition-colors hover:text-[color:var(--gold-dark)]"
             >
               Como funciona o tratamento →
@@ -281,7 +281,7 @@ shadow-sm
               }}
             />
           </div>
-          <div className="absolute bottom-4 left-4w-[160px] rounded-2xl border border-[color:var(--gold)]/20 bg-white/95 backdrop-blur-md p-4 shadow-soft md:w-auto md:-bottom-6 md:-left-6">
+          <div className="absolute bottom-4 left-4 w-[160px] rounded-2xl border border-[color:var(--gold)]/20 bg-white/95 backdrop-blur-md p-4 shadow-soft md:w-auto md:-bottom-6 md:-left-6">
             <div className="font-serif text-3xl text-gradient-gold">Atendimento Humanizado</div>
             <div className="text-xs uppercase tracking-wider text-[color:var(--ink-soft)]">
               6 anos cuidando de recuperações
@@ -293,9 +293,164 @@ shadow-sm
   );
 }
 
+function TreatmentFlow() {
+
+  const steps = [
+
+    {
+      number: "01",
+      title: "Primeiro contato",
+      text: "Você conversa com nossa equipe pelo WhatsApp e entendemos seu momento de recuperação.",
+    },
+
+    {
+      number: "02",
+      title: "Avaliação personalizada",
+      text: "Analisamos sua cirurgia e definimos o melhor protocolo para você.",
+    },
+
+    {
+      number: "03",
+      title: "Tratamento especializado",
+      text: "Iniciamos um acompanhamento personalizado para reduzir fibroses e controlar o inchaço.",
+    },
+
+    {
+      number: "04",
+      title: "Recuperação acompanhada",
+      text: "Monitoramos sua evolução para preservar o resultado da cirurgia.",
+    },
+
+  ];
+
+  return (
+
+<section
+id="tratamento"
+className="bg-[color:var(--cream)] md:pt-20 md:pb-17"
+>
+
+<div className="mx-auto max-w-7xl px-6">
+
+<div className="mx-auto max-w-3xl text-center">
+
+<div className="mb-3 text-xs uppercase tracking-[0.3em] text-[color:var(--gold-dark)]">
+
+COMO FUNCIONA O TRATAMENTO?
+
+</div>
+
+<h2 className="font-serif text-4xl md:text-5xl text-gradient-gold">
+
+Sua recuperação merece o mesmo cuidado que você dedicou à escolha da cirurgia.
+
+</h2>
+
+<p className="mt-6 text-lg leading-relaxed text-[color:var(--ink-soft)]">
+
+Na Metamorfose Pós-Operatório, acompanhamos cada etapa do tratamento para reduzir fibroses, controlar o inchaço, aliviar desconfortos e preservar o resultado da cirurgia com protocolos personalizados e atendimento humanizado.
+
+</p>
+
+</div>
+
+
+<div className="relative mt-20">
+
+<div className="absolute left-5 top-0 h-full w-px bg-[color:var(--gold)]/30 md:hidden"></div>
+
+<div className="hidden md:block absolute left-0 right-0 top-8 h-px bg-[color:var(--gold)]/30"></div>
+
+<div className="grid gap-10 md:grid-cols-4">
+
+{steps.map((step)=> (
+
+<div
+key={step.number}
+className="relative pl-14 md:pl-0"
+>
+
+<div
+className="
+absolute
+left-0
+top-0
+md:relative
+md:mx-auto
+grid
+h-10
+w-10
+place-items-center
+rounded-full
+bg-gradient-gold
+text-white
+font-semibold
+"
+>
+
+
+
+{step.number}
+
+</div>
+
+
+
+<div className="mt-2 md:mt-6">
+
+<h3 className="font-serif text-2xl">
+
+{step.title}
+
+</h3>
+
+<p className="mt-3 leading-relaxed text-[color:var(--ink-soft)]">
+
+{step.text}
+
+</p>
+
+
+</div>
+
+</div>
+
+))}
+
+</div>
+
+</div>
+
+</div>
+{/* NOVO CTA */}
+    <div className="reveal mt-20 text-center">
+
+      <h3 className="font-serif text-3xl text-gradient-gold md:text-4xl">
+        Vamos cuidar da sua recuperação?
+      </h3>
+
+      <p className="mx-auto mt-5 mb-8 max-w-2xl text-base leading-relaxed text-[color:var(--ink-soft)] md:text-lg">
+        Quanto antes o acompanhamento começar, maiores são as chances de reduzir
+        fibroses, controlar o inchaço e preservar o resultado da sua cirurgia.
+      </p>
+
+      <CtaButton>
+        Quero proteger minha cirurgia!
+      </CtaButton>
+
+    </div>
+</section>
+
+  );
+  
+
+}
+
+
+
 function About() {
   return (
-    <section id="sobre" className="bg-[color:var(--cream)] py-24 md:py-32">
+    <section id="sobre" className="bg-white py-20 md:py-20">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-14 px-5 md:px-8 lg:grid-cols-2 lg:items-center">
         <div className="reveal order-2 lg:order-1">
           <div className="relative overflow-hidden rounded-[2rem] shadow-soft">
@@ -311,26 +466,30 @@ function About() {
         </div>
         <div className="reveal order-1 lg:order-2">
           <div className="mb-3 text-xs uppercase tracking-[0.3em] text-[color:var(--gold-dark)]">
-            Nossa essência
+            QUEM VAI CUIDAR DA SUA RECUPERAÇÃO
           </div>
           <h2 className="font-serif text-4xl text-gradient-gold md:text-5xl">
-            Sobre a Metamorfose
+            Uma equipe especializada para cuidar de cada etapa do seu pós-operatório.
           </h2>
-          <div className="mt-6 h-px w-16 bg-[color:var(--gold)]" />
-          <p className="mt-6 text-base leading-relaxed text-[color:var(--ink)] md:text-lg">
-            Na Metamorfose, acreditamos que a cirurgia é apenas o começo da sua
-            transformação. O verdadeiro resultado que você tanto deseja começa
-            na recuperação. Somos especializados em pós-operatório, com uma
-            equipe treinada para cuidar de cada detalhe da sua recuperação; do
-            controle do edema à cicatrização perfeita; do conforto emocional ao
-            resultado estético que você merece.
+          <div className="mt-4 h-px w-16 bg-[color:var(--gold)]" />
+          <p className="mt-4 text-base leading-relaxed text-[color:var(--ink)] md:text-lg">
+            Na Metamorfose Pós-Operatório, acreditamos que uma boa recuperação começa com acolhimento, atenção aos detalhes e acompanhamento especializado.
+           <p className="mt-4 text-base leading-relaxed text-[color:var(--ink)] md:text-lg"></p>
+            Cada paciente recebe um plano de cuidados personalizado, desenvolvido de acordo com o tipo de cirurgia, o momento da recuperação e suas necessidades individuais. 
+            <p className="mt-4 text-base leading-relaxed text-[color:var(--ink)] md:text-lg"></p>
+            Nossa equipe acompanha de perto a evolução do tratamento para reduzir fibroses, controlar o inchaço e preservar o resultado conquistado.
+            <p className="mt-4 text-base leading-relaxed text-[color:var(--ink)] md:text-lg"></p>
+            ✓ Atendimento individualizado
+            <p className="mt-4 text-base leading-relaxed text-[color:var(--ink)] md:text-lg"></p>
+            ✓ Protocolos personalizados
+            <p className="mt-4 text-base leading-relaxed text-[color:var(--ink)] md:text-lg"></p>
+            ✓ Especialistas em pós-operatório
           </p>
           <p className="mt-4 font-serif text-xl italic text-[color:var(--gold-dark)]">
-            "Aqui, você não é mais um paciente. Você é uma história de
-            transformação."
+            "Sua recuperação merece o mesmo cuidado que você dedicou à escolha da cirurgia."
           </p>
           <div className="mt-8">
-            <CtaButton variant="secondary">Quero saber mais</CtaButton>
+            <CtaButton variant="secondary">Quero iniciar meu acompanhamento</CtaButton>
           </div>
         </div>
       </div>
@@ -366,7 +525,7 @@ function WhySection() {
     },
   ];
   return (
-    <section id="porque" className="py-24 md:py-32">
+    <section id="porque" className="bg-[color:var(--cream)] py-20 md:py-20">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
           <div className="mb-3 text-xs uppercase tracking-[0.3em] text-[color:var(--gold-dark)]">
@@ -431,7 +590,7 @@ function Testimonials() {
     },
   ];
   return (
-    <section id="avaliacoes" className="bg-[color:var(--cream)] py-24 md:py-32">
+    <section id="avaliacoes" className="bg-white py-20 md:py-20">
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <div className="reveal mx-auto max-w-2xl text-center">
           <div className="mb-3 text-xs uppercase tracking-[0.3em] text-[color:var(--gold-dark)]">
@@ -492,13 +651,13 @@ function FAQ() {
       a: "O número de sessões varia de acordo com o tipo de cirurgia e a evolução de cada paciente. Na sua avaliação inicial, nossa equipe elaborará um plano personalizado para você.",
     },
     {
-      q: "Como posso agendar minha avaliação?",
-      a: "É simples! Clique em  \"Agendar meu Pós-Operatório\" e você será direcionada diretamente para o nosso WhatsApp. Nossa equipe está pronta para te atender!",
+      q: "Já estou com fibrose. Ainda vale a pena iniciar o tratamento?",
+      a: "Mesmo que a fibrose já tenha começado, um acompanhamento especializado pode ajudar na recuperação. Cada caso é avaliado individualmente para definir o protocolo mais adequado.",
     },
   ];
   const [open, setOpen] = useState<number | null>(0);
   return (
-    <section id="faq" className="py-24 md:py-32">
+    <section id="faq" className="bg-[color:var(--cream)] py-20 md:py-20">
       <div className="mx-auto max-w-4xl px-5 md:px-8">
         <div className="reveal text-center">
           <div className="mb-3 text-xs uppercase tracking-[0.3em] text-[color:var(--gold-dark)]">
@@ -549,7 +708,7 @@ function FAQ() {
 
 function FinalCta() {
   return (
-    <section className="relative overflow-hidden py-24 md:py-32">
+    <section className="relative overflow-hidden py-18 md:py-18">
       <div
         className="absolute inset-0 -z-10"
         style={{
@@ -599,6 +758,7 @@ function Footer() {
           <span className="font-serif text-lg font-semibold text-[color:var(--gold-dark)]">
             Metamorfose Pós-Operatório
           </span>
+          
         </a>
         <div className="flex gap-4">
           <a
@@ -656,6 +816,7 @@ function LandingPage() {
       <Header />
       <main>
         <Hero />
+        <TreatmentFlow />
         <About />
         <WhySection />
         <Testimonials />
