@@ -197,7 +197,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden pt-32 pb-20 md:pt-20 md:pb-28">
+    <section id="top" className="relative overflow-hidden pt-32 pb-20 md:pt-28 md:pb-35">
       <div className="absolute inset-0 -z-10 bg-gradient-gold-soft" />
       <div
         className="absolute -top-32 -right-40 -z-10 h-[520px] w-[520px] rounded-full opacity-30 blur-3xl"
