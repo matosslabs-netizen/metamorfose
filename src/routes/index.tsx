@@ -217,20 +217,35 @@ border-[#D8B15C]
 bg-[#FFF9EF]
 px-5
 py-2
-text-[11px]
+text-[10px]
 font-medium
 uppercase
 tracking-[0.28em]
 text-[color:var(--gold-dark)]
 shadow-sm
 ">
-            <Sparkles size={14} /> Especialistas na recuperação de pacientes pós-cirúrgicas em Brasília
+            <Sparkles size={13} /> Especialistas na recuperação de pacientes pós-cirúrgicas em Brasília
           </div>
-          <h1 className="max-w-[620px] font-serif text-4xl leading-[1.1] text-gradient-gold md:text-5xl lg:text-6xl">
-            Sua cirurgia foi um investimento.
+          <h1 className="font-serif leading-none text-gradient-gold">
+
+            <span className="block text-[2.8rem] md:text-5xl">
+              Sua cirurgia foi um
+            </span>
+
+            <span className="mt-0 block text-[4rem] font-medium md:text-7xl">
+              investimento.
+            </span>
+
+          </h1>
+
+          <h2 className="mt-1 max-w-[520px] font-serif text-[2.3rem] leading-tight text-gradient-gold md:text-4xl">
+            Proteja esse resultado.
+          </h2>
+{/*           <h1 className="max-w-[620px] font-serif text-[3.2rem] leading-[1.08] text-gradient-gold md:text-5xl lg:text-6xl">
+{            Sua cirurgia foi um investimento.
             <br />
             Proteja esse resultado com um acompanhamento especializado.
-          </h1>
+          </h1>} */}
           <p className="mt-6 max-w-[580px] text-base leading-relaxed text-[color:var(--gold-dark)] md:text-lg">
             Reduzimos fibroses, controlamos o inchaço e acompanhamos sua recuperação para que você aproveite o melhor resultado da sua cirurgia.
           </p>
