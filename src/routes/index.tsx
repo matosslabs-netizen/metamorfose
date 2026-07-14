@@ -224,27 +224,27 @@ tracking-[0.28em]
 text-[color:var(--gold-dark)]
 shadow-sm
 ">
-            <Sparkles size={14} /> Referência em Pós-Operatório em Brasília
+            <Sparkles size={14} /> Especialistas na recuperação de pacientes pós-cirúrgicas em Brasília
           </div>
-          <h1 className="font-serif text-5xl leading-[1.05] text-gradient-gold md:text-6xl lg:text-7xl">
-            Metamorfose
+          <h1 className="max-w-[620px] font-serif text-4xl leading-[1.1] text-gradient-gold md:text-5xl lg:text-6xl">
+            Sua cirurgia foi um investimento.
             <br />
-            Pós-Operatório
+            Proteja esse resultado com um acompanhamento especializado.
           </h1>
-          <p className="mt-5 font-sans text-lg font-medium tracking-wide text-[color:var(--gold-dark)] md:text-xl">
-            Especializados em recuperação pós-cirúrgica
+          <p className="mt-6 max-w-[580px] text-base leading-relaxed text-[color:var(--gold-dark)] md:text-lg">
+            Reduzimos fibroses, controlamos o inchaço e acompanhamos sua recuperação para que você aproveite o melhor resultado da sua cirurgia.
           </p>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-[color:var(--ink-soft)] md:text-lg">
-            Cuidado especializado para garantir sua recuperação com segurança,
-            conforto e os melhores resultados.
-          </p>
+{/*           <p className="mt-5 max-w-xl text-base leading-relaxed text-[color:var(--ink-soft)] md:text-lg">
+            Sua recuperação merece o mesmo cuidado que você dedicou à escolha da cirurgia. Nossa equipe acompanha cada etapa do pós-operatório para oferecer mais segurança, conforto e uma recuperação que valoriza o resultado conquistado.
+          </p> */}
+
           <div className="mt-9 flex flex-wrap gap-4">
-            <CtaButton>Agendar meu Pós-Operatório</CtaButton>
+            <CtaButton>Quero falar com um especialista</CtaButton>
             <a
               href="#sobre"
               className="inline-flex items-center justify-center rounded-full px-7 py-3.5 text-sm font-semibold uppercase tracking-wide text-[color:var(--ink)] transition-colors hover:text-[color:var(--gold-dark)]"
             >
-              Conheça a clínica →
+              Como funciona o tratamento →
             </a>
           </div>
         </div>
@@ -266,10 +266,10 @@ shadow-sm
               }}
             />
           </div>
-          <div className="absolute -bottom-6 -left-6 hidden rounded-2xl border border-[color:var(--gold)]/25 bg-white px-6 py-4 shadow-soft md:block">
-            <div className="font-serif text-3xl text-gradient-gold">+40%</div>
+          <div className="absolute bottom-4 left-4w-[160px] rounded-2xl border border-[color:var(--gold)]/20 bg-white/95 backdrop-blur-md p-4 shadow-soft md:w-auto md:-bottom-6 md:-left-6">
+            <div className="font-serif text-3xl text-gradient-gold">Atendimento Humanizado</div>
             <div className="text-xs uppercase tracking-wider text-[color:var(--ink-soft)]">
-              Recuperação mais rápida
+              6 anos cuidando de recuperações
             </div>
           </div>
         </div>
