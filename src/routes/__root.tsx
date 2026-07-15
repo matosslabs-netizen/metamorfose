@@ -154,28 +154,30 @@ function RootShell({ children }: { children: ReactNode }) {
           </ScriptOnce>
       </head>
       <body>
-        <{/* Google Tag Manager */}
+        {/* Google Tag Manager */}
         <noscript>
-          <iframe 
+          <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-N67PSM88"
             height="0"
             width="0"
             style={{ display: "none", visibility: "hidden" }}
-            />
-        </noscript>
-        <{/* End Google Tag Manager */}
-        {children}
-        <noscript>
-          <img
-            height="1"
-            width="1"
-            style={{ display: "none" }}
-            src="https://www.facebook.com/tr?id=4081535635312598&ev=PageView&noscript=1"
-            alt=""
           />
         </noscript>
-        <Scripts />
-      </body>
+
+  {children}
+
+          <noscript>
+            <img
+              height="1"
+              width="1"
+              style={{ display: "none" }}
+              src="https://www.facebook.com/tr?id=4081535635312598&ev=PageView&noscript=1"
+              alt=""
+            />
+          </noscript>
+
+          <Scripts />
+</body>
 
     </html>
   );
